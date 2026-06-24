@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Joao Silva",
+    "email": "joao@email.com",
+    "gender": "male",
+    "birth_date": "1990-01-15",
+    "phones": ["11999999999"],
+    "country": "BR",
+    "region": "Sao Paulo",
+    "city": "Sao Paulo",
+    "neighborhood": "Vila Madalena",
+    "address": "Rua das Flores, 123",
+    "zipcode": "01310100",
+    "headline": "Desenvolvedor Full Stack",
+    "summary": "Profissional com 5 anos de experiencia em desenvolvimento de APIs.",
+    "salary": 5000,
+    "position_category": "technology",
+    "experience_level": "mid",
+    "job_code": "#SOS1601",
+    "tags": ["nodejs", "react"],
+    "pages": ["https://linkedin.com/in/joao"],
+    "custom_fields": {
+      "cpf": "1234"
+    },
+    "experiences": [
+      {
+        "company": "Empresa XYZ",
+        "position": "Desenvolvedor Pleno",
+        "attributes": "Desenvolvimento de APIs REST.",
+        "start_date": "2020-03-01T00:00:00.000Z",
+        "end_date": null,
+        "current_job": true
+      }
+    ],
+    "educations": [
+      {
+        "course": "Ciencia da Computacao",
+        "education_degree": "bachelor_degree",
+        "institution": "USP",
+        "start_date": "2010-02-01T00:00:00.000Z",
+        "end_date": "2014-12-01T00:00:00.000Z",
+        "incomplete": false
+      }
+    ],
+    "languages": [
+      {
+        "language": "pt",
+        "level": 4
+      },
+      {
+        "language": "en",
+        "level": 3
+      }
+    ]
+  }
+]

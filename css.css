@@ -1,0 +1,60 @@
+// Base Colors
+$black: #131313
+$white: #FFF
+
+// Primary Colors
+$primary-50: #E6F8F5
+$primary-100: #CAEDE1
+$primary-200: #00DF81
+$primary-300: #01C38D
+$primary-500: #03624C
+$primary-800: #06302B
+$primary-900: #021B1A
+$primary-950: #030F0E
+
+// Secondary Colors
+$secondary-50: #F1FBFF
+$secondary-200: #58B1FF
+$secondary-500: #072E75
+$secondary-600: #132D46
+$secondary-700: #292742
+$secondary-800: #091740
+$secondary-900: #02142A
+$secondary-950: #191E29
+
+// Gray Colors
+$gray-50: #F4F6F6
+$gray-100: #EEF0F0
+$gray-200: #D8DFDE
+$gray-300: #B6C3C2
+$gray-400: #8EA2A0
+$gray-500: #718684
+$gray-600: #5B6E6C
+$gray-700: #4A5A5A
+$gray-800: #404C4B
+$gray-900: #384242
+$gray-950: #252C2C
+
+// Warning Colors
+$red-100: #FFCDCC
+$red-300: #FF9292
+$red-700: #DB0000
+$red-800: #B50000
+$red-900: #940808
+$yellow-100: #FFF5C5
+$yellow-300: #FFDA46
+$yellow-400: #FFC71B
+$yellow-500: #FFA500
+$yellow-600: #E27C00
+
+// Tamanhos de fonte
+
+$font-xs: 0.625rem // 10px
+$font-sm: 0.812rem // 13px
+$font-md: 1rem // 16px
+$font-lg: 1.25rem // 20px
+$font-xl: 1.562rem // 25px
+$font-2xl: 1.938rem // 31px
+$font-3xl: 2.438rem // 39px
+$font-4xl: 3.062rem // 49px
+$font-5xl: 3.812rem // 61px

@@ -1,0 +1,1 @@
+"""Quickin candidate integration package."""

@@ -1,0 +1,46 @@
+{
+  "event": "closedProtocol",
+  "entry": {
+    "_id": "6a206fa522a49d0e3262b68a",
+    "chatId": "5511911761633",
+    "protocol_number": "17805106290448629",
+    "contact": {
+      "name": "Rafael Fernandes",
+      "whatsappId": "5511911761633",
+      "address": {
+        "cidade": "Sao Paulo",
+        "estado": "Sao Paulo",
+        "bairro": "Centro",
+        "cep": "01001000"
+      }
+    },
+    "tags": [
+      {
+        "_id": "60be6b9ac670d80845ccdd13",
+        "tag": "SOS1601"
+      }
+    ],
+    "messages": [
+      {
+        "direction": "incoming",
+        "message_type": "text",
+        "message": "Nome: Rafael Fernandes"
+      },
+      {
+        "direction": "incoming",
+        "message_type": "text",
+        "message": "Email: rafael.teste@example.com"
+      },
+      {
+        "direction": "incoming",
+        "message_type": "text",
+        "message": "Telefone: 11 91111-2222"
+      },
+      {
+        "direction": "incoming",
+        "message_type": "text",
+        "message": "Cargo: Tecnico em Edificacao"
+      }
+    ]
+  }
+}

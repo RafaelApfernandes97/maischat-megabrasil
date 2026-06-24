@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Candidato Teste Integracao",
+    "email": "teste.integracao.megabrasil@example.com",
+    "phones": ["11999999999"],
+    "country": "BR",
+    "region": "Sao Paulo",
+    "city": "Sao Paulo",
+    "headline": "Candidato teste de integracao",
+    "summary": "Cadastro criado para validar a integracao automatica com a Quickin.",
+    "tags": ["teste-integracao"],
+    "job_code": "#SOS1601",
+    "custom_fields": {
+      "origem": "teste_integracao_codex"
+    }
+  }
+]

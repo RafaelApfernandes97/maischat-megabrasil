@@ -1,0 +1,75 @@
+{
+  "protocol:17811035051189673": {
+    "status": "received",
+    "request_id": "1781103732168",
+    "dedupe_key": "protocol:17811035051189673",
+    "candidate": {
+      "name": "Rafael Fernandes Mateus",
+      "phones": [
+        "5511911761633"
+      ],
+      "country": "BR",
+      "region": "SP",
+      "city": "Embu das Artes",
+      "neighborhood": "Jardim Laila",
+      "address": "Rua Jaguaré",
+      "zipcode": "06813170",
+      "summary": "Conversa importada automaticamente. Protocolo: 17811035051189673.\n\nTranscricao:\nincoming: Ola\noutgoing: Bot de testes da Mais Chat\noutgoing: A qualquer momento digite \"start\" para voltar ao início ou \"menu\" para as escolhas\noutgoing: O que você deseja fazer?\n*1* - Ir para atendimento humano\n*2* - Mensagem interativa\n*3* - Teste com IA\n*4* - Teste Call API\n*5* - Outros testes\n*10* - Encerrar atendimento",
+      "custom_fields": {
+        "conversation_id": "6a297b9197f2c40013a97bf2",
+        "protocol_number": "17811035051189673",
+        "chat_id": "5511911761633",
+        "source_event": "closedProtocol"
+      },
+      "require_first_stage": true,
+      "fail_on_stage_mismatch": false,
+      "job_code": "#WHI2141"
+    },
+    "quickin": {
+      "index": 0,
+      "action": "create",
+      "candidate_id": null,
+      "job_code": "#WHI2141",
+      "job_id": null,
+      "name": "Rafael Fernandes Mateus",
+      "status": "validated"
+    }
+  },
+  "protocol:17805106290448629": {
+    "status": "received",
+    "request_id": "1781103734675",
+    "dedupe_key": "protocol:17805106290448629",
+    "candidate": {
+      "name": "Rafael Fernandes",
+      "phones": [
+        "11911112222"
+      ],
+      "country": "BR",
+      "region": "Sao Paulo",
+      "city": "Sao Paulo",
+      "neighborhood": "Centro",
+      "zipcode": "01001000",
+      "headline": "Tecnico em Edificacao",
+      "summary": "Conversa importada automaticamente. Protocolo: 17805106290448629.\n\nTranscricao:\nincoming: Nome: Rafael Fernandes\nincoming: Email: rafael.teste@example.com\nincoming: Telefone: 11 91111-2222\nincoming: Cargo: Tecnico em Edificacao",
+      "custom_fields": {
+        "conversation_id": "6a206fa522a49d0e3262b68a",
+        "protocol_number": "17805106290448629",
+        "chat_id": "5511911761633",
+        "source_event": "closedProtocol"
+      },
+      "require_first_stage": true,
+      "fail_on_stage_mismatch": false,
+      "email": "rafael.teste@example.com",
+      "job_code": "#SOS1601"
+    },
+    "quickin": {
+      "index": 0,
+      "action": "create",
+      "candidate_id": null,
+      "job_code": "#SOS1601",
+      "job_id": null,
+      "name": "Rafael Fernandes",
+      "status": "validated"
+    }
+  }
+}
