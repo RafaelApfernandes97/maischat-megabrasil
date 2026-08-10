@@ -68,16 +68,26 @@ python .\sync_candidates.py --resources
 
 ## Webhook de conversas
 
-O webhook recebe o JSON de conversa em `POST /webhook/conversations`, extrai os dados do candidato e usa `entry.tags[].tag` como codigo da vaga. Somente o evento `closedProtocol` cria uma candidatura; eventos de validação como `edicao` e `revalidacao` são respondidos com `status: ignored`.
+O webhook recebe o JSON de conversa em `POST /webhook/conversations`, extrai os dados do candidato e usa `entry.tags[].tag` como codigo da vaga. Somente o evento `queueProtocol` cria uma candidatura, no momento em que o protocolo entra na fila de atendimento; os demais eventos (incluindo `closedProtocol`, `edicao` e `revalidacao`) são respondidos com `status: ignored`.
+
+O evento `queueProtocol` carrega apenas `contact` e `tags` — não inclui `messages`. Por isso, na entrada da fila a candidatura é montada a partir do contato (nome, `whatsappId`, endereço) e da tag da vaga; dados digitados na conversa (CPF, e-mail/telefone informados no chat) e currículo em PDF anexado não estão disponíveis nesse momento. A tag da vaga continua sendo obrigatória.
 
 Exemplo:
 
 ```json
 {
+  "event": "queueProtocol",
   "entry": {
+    "protocol_number": "17805106290448629",
     "contact": {
       "name": "Rafael Fernandes",
-      "whatsappId": "5511911761633"
+      "whatsappId": "5511911761633",
+      "address": {
+        "cidade": "Sao Paulo",
+        "estado": "SP",
+        "bairro": "Centro",
+        "cep": "01001000"
+      }
     },
     "tags": [
       {
@@ -85,13 +95,11 @@ Exemplo:
         "tag": "SOS1601"
       }
     ],
-    "messages": [
-      {
-        "direction": "incoming",
-        "message_type": "text",
-        "message": "Email: rafael@example.com"
-      }
-    ]
+    "queue": {
+      "_id": "6653dd33ee44ff5566001122",
+      "name": "Suporte"
+    },
+    "state_protocol": "queue"
   }
 }
 ```
@@ -118,7 +126,7 @@ O modo `--dry-run` e o modo real usam chaves de deduplicação separadas. Assim,
 
 A API pública da Quickin exige `email` e `gdpr_consent`. Quando a conversa não contém e-mail, a integração cria um identificador não roteável e estável no formato `whatsapp-<numero>@sem-email.invalid`; o telefone real continua sendo enviado normalmente.
 
-Quando o protocolo contém uma mensagem recebida com `message_type: file` e um PDF em `fileData`, a integração baixa e envia esse currículo original. A URL deve usar HTTPS e, por padrão, o host `s3.mais.chat`; o tamanho máximo é 10 MB. Se o link estiver expirado ou o arquivo for inválido, a integração gera o currículo automático como fallback. Esses limites podem ser alterados com `RESUME_ALLOWED_HOSTS` e `RESUME_MAX_BYTES`.
+Como o evento `queueProtocol` não traz `messages`, não há PDF anexado na conversa nesse momento: a integração gera automaticamente o currículo a partir dos dados do candidato. A extração de currículo original de uma mensagem com `message_type: file` e `fileData` continua suportada para payloads que contenham `messages` (por exemplo, reprocessamento manual): a URL deve usar HTTPS e, por padrão, o host `s3.mais.chat`, com tamanho máximo de 10 MB, ajustáveis por `RESUME_ALLOWED_HOSTS` e `RESUME_MAX_BYTES`.
 
 Executar os testes automatizados:
 

@@ -19,7 +19,7 @@ from sync_candidates import sync_candidates
 
 
 logger = logging.getLogger(__name__)
-SUPPORTED_EVENT = "closedProtocol"
+SUPPORTED_EVENT = "queueProtocol"
 
 
 class WebhookHandler(BaseHTTPRequestHandler):
@@ -94,7 +94,7 @@ class WebhookHandler(BaseHTTPRequestHandler):
                 return
             candidate = conversation_to_candidate(payload)
             if not candidate.get("job_code"):
-                raise ValueError("closedProtocol must contain a vacancy tag, for example #AGX1226")
+                raise ValueError(f"{SUPPORTED_EVENT} must contain a vacancy tag, for example #AGX1226")
             logger.info(
                 "Candidate extracted request_id=%s name=%s email=%s job_code=%s phone_count=%s",
                 request_id,

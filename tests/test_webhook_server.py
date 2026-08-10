@@ -59,15 +59,14 @@ class WebhookServerTests(unittest.TestCase):
         self.assertEqual(response["status"], "ignored")
         self.assertFalse(self.store.path.exists())
 
-    def test_closed_protocol_is_validated_and_namespaced_as_dry_run(self) -> None:
+    def test_queue_protocol_is_validated_and_namespaced_as_dry_run(self) -> None:
         payload = {
-            "event": "closedProtocol",
+            "event": "queueProtocol",
             "entry": {
                 "_id": "entry-123",
                 "protocol_number": "protocol-123",
                 "contact": {"name": "Candidato Teste", "whatsappId": "5511999999999"},
                 "tags": [{"tag": "#AGX1226"}],
-                "messages": [],
             },
         }
 
@@ -93,7 +92,7 @@ class WebhookServerTests(unittest.TestCase):
 
     def test_missing_email_gets_stable_non_routable_whatsapp_identifier(self) -> None:
         payload = {
-            "event": "closedProtocol",
+            "event": "queueProtocol",
             "entry": {
                 "contact": {"name": "Candidato Teste", "whatsappId": "+55 11 99999-9999"},
                 "tags": [{"tag": "#AGX1226"}],
