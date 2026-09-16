@@ -19,7 +19,7 @@ from sync_candidates import sync_candidates
 
 
 logger = logging.getLogger(__name__)
-SUPPORTED_EVENT = "queueProtocol"
+SUPPORTED_EVENT = "closedProtocol"
 
 
 class WebhookHandler(BaseHTTPRequestHandler):
